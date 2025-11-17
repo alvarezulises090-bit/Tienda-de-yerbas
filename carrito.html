@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tienda de yerbas - Carrito</title>
+    <link rel="shortcut icon" href="img/logo.jpg" type="image/x-icon">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+    <header>
+        <nav class="navbar navbar-expand-lg bg-body-tertiary">
+            <div class="container-fluid align-items-center">
+
+                <!-- LOGO -->
+                <a class="navbar-brand d-flex align-items-center" href="#inicio">
+                    <img src="img/logo.jpg" alt="Logo" width="40" height="40" class="me-2">
+                </a>
+
+                <!-- BOTÓN RESPONSIVE -->
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarTogglerDemo01">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- MENÚ -->
+                <div class="collapse navbar-collapse" id="navbarTogglerDemo01">
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                        <li class="nav-item"><a class="nav-link active" href="#inicio">Inicio</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#yerbas">Yerbas</a></li>
+                    </ul>
+
+                    <!-- BARRA DE BÚSQUEDA -->
+                    <form class="d-flex mx-auto search-bar" role="search">
+                        <input class="form-control" type="search" placeholder="Buscar...">
+                    </form>
+
+                    <button class="input-group-text btn-efectt search-btn" type="submit">
+                        <i class="fa-solid fa-magnifying-glass" style="color: #000000;"></i>
+                    </button>
+
+                    <div class="d-flex align-items-center header-icons">
+                        <a href="logIn.html" class="btn-effect px-3"><i class="fa-solid fa-user fa-xl"
+                                style="color: #000000;"></i></a>
+                        <a href="carrito.html" class="btn-effect position-relative">
+                            <i class="fa-solid fa-cart-shopping fa-xl" style="color: #000000;"></i>
+
+                            <span id="carrito-contador"
+                                class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger d-none">
+                                0
+                                <span class="visually-hidden">artículos en el carrito</span>
+                            </span>
+                        </a>
+                    </div>
+
+                </div>
+            </div>
+        </nav>
+    </header>
+
+
+    <main class="container my-5" style="min-height: 50vh;">
+        <h1 class="text-center mb-4">Mi Carrito de Compras</h1>
+
+        <table class="table align-middle">
+            <thead>
+                <tr>
+                    <th scope="col">Imagen</th>
+                    <th scope="col">Producto</th>
+                    <th scope="col">Precio</th>
+                    <th scope="col" class="text-center">Cantidad</th>
+                    <th scope="col">Subtotal</th>
+                    <th scope="col">Eliminar</th>
+                </tr>
+            </thead>
+            <tbody id="lista-carrito">
+            </tbody>
+        </table>
+
+        <div id="carrito-vacio" class="alert alert-info text-center" style="display: none;">
+            Tu carrito de compras está vacío. <a href="Principal.html">¡Comienza a comprar!</a>
+        </div>
+
+
+        <div class="d-flex justify-content-end" id="carrito-total-contenedor">
+            <div>
+                <h4 id="total-carrito" class="fw-bold text-end mb-3">Total: $0</h4>
+                <div class="d-grid gap-2 d-md-flex justify-content-md-end">
+                    <button class="btn btn-outline-danger" id="btn-vaciar-carrito">
+                        Vaciar Carrito <i class="fa-solid fa-trash-can"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="row text-start py-2">
+            </div>
+            <div class="row pt-4">
+                <h5>Tienda de Yerbas</h5>
+                <p>© 2025 Tienda de Yerbas. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
